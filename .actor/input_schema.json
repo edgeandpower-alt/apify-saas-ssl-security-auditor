@@ -1,0 +1,18 @@
+{
+  "title": "SaaS Security Auditor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "targetUrls": {
+      "title": "Target SaaS / Web URLs",
+      "type": "array",
+      "editor": "stringList",
+      "prefill": [
+        "https://edgeandpower-alt.github.io/smart-calc-hub/"
+      ]
+    }
+  },
+  "required": [
+    "targetUrls"
+  ]
+}
