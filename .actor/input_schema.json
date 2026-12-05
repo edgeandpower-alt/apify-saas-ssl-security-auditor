@@ -6,6 +6,7 @@
     "targetUrls": {
       "title": "Target SaaS / Web URLs",
       "type": "array",
+      "description": "List of SaaS or web application URLs to audit for HTTP security headers and TTFB latency.",
       "editor": "stringList",
       "prefill": [
         "https://edgeandpower-alt.github.io/smart-calc-hub/"
